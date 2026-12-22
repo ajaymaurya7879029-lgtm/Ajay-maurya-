@@ -1,0 +1,2 @@
+# Ajay-maurya-
+Equalizerstudio 
